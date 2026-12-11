@@ -7,7 +7,7 @@ Mix synthesized surf, rain, wind, and drone layers locally with a sleep fade tim
 ## What it does
 
 - Four independent procedural layers
-- Live per-layer gain control
+- Live per-layer gain control and Coastal, Rain shower, and Low drone presets
 - Timed final fade and stop
 
 ## Requirements
@@ -22,7 +22,7 @@ npm test
 npm start
 ```
 
-Open http://127.0.0.1:8080 in a modern browser. TypeScript source compiles to `dist/` when running `npm test` or `npm run build`. Start audio with an explicit button click.
+Open http://127.0.0.1:8080 in a modern browser. Start audio with an explicit button click.
 
 ## Usage and examples
 
